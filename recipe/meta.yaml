@@ -1,6 +1,6 @@
 {% set name = "torchmd-net" %}
-{% set version = "3.1.0" %}
-{% set sha256 = "8595739262b871758f743380d4736d3b4ccda21631b92089158b0d6a5e7adbcb" %}
+{% set version = "3.1.1" %}
+{% set sha256 = "ca001dce91b3339288d6a970b0428fd02a3446db8a11787220f7dd3573e78c3a" %}
 
 package:
   name: {{ name|lower }}
